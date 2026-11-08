@@ -251,14 +251,28 @@
    "brier_q3_baseline": 0.2494,
    "log_score_pole": -2.04,
    "rank_corr": 0.924
+  },
+  {
+   "round": 20,
+   "name": "S\u00e3o Paulo Grand Prix",
+   "actual_pole": "NOR",
+   "p_actual_pole": 0.092,
+   "favourite": "VER",
+   "p_favourite": 0.218,
+   "favourite_right": false,
+   "q3_hits": 5,
+   "brier_q3": 0.3319,
+   "brier_q3_baseline": 0.2494,
+   "log_score_pole": -2.386,
+   "rank_corr": 0.539
   }
  ],
- "latest": "r20.json",
+ "latest": "r21.json",
  "summary": {
-  "forecasts": 18,
+  "forecasts": 19,
   "favourite_right": 4,
-  "q3_skill": 0.663,
-  "mean_rank_corr": 0.866,
-  "mean_p_actual_pole": 0.16
+  "q3_skill": 0.611,
+  "mean_rank_corr": 0.849,
+  "mean_p_actual_pole": 0.156
  }
 }

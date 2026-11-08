@@ -1,5 +1,5 @@
 {
- "latest": 19,
+ "latest": 20,
  "rounds": [
   {
    "round": 1,
@@ -169,6 +169,15 @@
    "location": "Mexico City",
    "date": "2026.10.31",
    "file": "r19.json",
+   "passed": true,
+   "status": "warn"
+  },
+  {
+   "round": 20,
+   "name": "S\u00e3o Paulo Grand Prix",
+   "location": "S\u00e3o Paulo",
+   "date": "2026.11.07",
+   "file": "r20.json",
    "passed": true,
    "status": "warn"
   }
