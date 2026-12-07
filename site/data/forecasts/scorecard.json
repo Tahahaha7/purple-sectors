@@ -293,14 +293,28 @@
    "brier_q3_baseline": 0.2494,
    "log_score_pole": -1.931,
    "rank_corr": 0.931
+  },
+  {
+   "round": 23,
+   "name": "Abu Dhabi Grand Prix",
+   "actual_pole": "HAD",
+   "p_actual_pole": 0.058,
+   "favourite": "ANT",
+   "p_favourite": 0.297,
+   "favourite_right": false,
+   "q3_hits": 10,
+   "brier_q3": 0.0232,
+   "brier_q3_baseline": 0.2479,
+   "log_score_pole": -2.847,
+   "rank_corr": 0.948
   }
  ],
  "latest": "r23.json",
  "summary": {
-  "forecasts": 21,
+  "forecasts": 22,
   "favourite_right": 5,
-  "q3_skill": 0.607,
-  "mean_rank_corr": 0.85,
-  "mean_p_actual_pole": 0.159
+  "q3_skill": 0.621,
+  "mean_rank_corr": 0.855,
+  "mean_p_actual_pole": 0.154
  }
 }
